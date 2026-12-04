@@ -10,7 +10,6 @@ export const SITE = {
   title: "Kirinyaga: a field guide to Mount Kenya",
   description:
     "Walk three routes up Mount Kenya in 3D. A field guide to Africa's second-highest mountain, drawn from open elevation data and OpenStreetMap, with a source for every figure.",
-  repo: "https://github.com/dr-justo/kirinyaga",
   author: "Justine Nicolao",
   authorUrl: "https://jnicolao.com",
 };

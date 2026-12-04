@@ -8,7 +8,7 @@ import { AREA_KM, ROUTES, TERRAIN } from "@/lib/data";
 import { kilometres, metres } from "@/lib/format";
 import { profilePath, profileY } from "@/lib/profile";
 import type { Route } from "@/lib/route";
-import { EXAGGERATION, PROFILE_CEILING, PROFILE_FLOOR, SITE } from "@/lib/view";
+import { EXAGGERATION, PROFILE_CEILING, PROFILE_FLOOR } from "@/lib/view";
 import { ZONES } from "@/lib/zones";
 
 import { Refs } from "./refs";
@@ -468,23 +468,11 @@ export function Footer() {
         Kirinyaga
       </p>
       <div className="mt-10 grid gap-x-8 gap-y-6 text-[0.875rem] leading-normal md:grid-cols-12">
-        <p className="md:col-span-4">
-          A concept site by{" "}
-          <a href={SITE.authorUrl} rel="author">
-            {SITE.author}
-          </a>
-          . It is not a guiding company and it sells nothing.
-        </p>
-        <p className="text-ink-soft md:col-span-5">
+        <p className="max-w-[34rem] text-ink-soft md:col-span-9">
           Map data from OpenStreetMap contributors, under the Open Database Licence. Elevation from Terrain
           Tiles, with SRTM data courtesy of the U.S. Geological Survey.
         </p>
         <ul className="kicker flex gap-6 md:col-span-3 md:justify-end">
-          <li>
-            <a href={SITE.repo} className="text-ink!">
-              Source code
-            </a>
-          </li>
           <li>
             <a href="#top" className="text-ink!">
               Back to top
