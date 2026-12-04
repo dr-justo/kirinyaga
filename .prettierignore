@@ -1,0 +1,7 @@
+.next
+.cache
+node_modules
+package-lock.json
+next-env.d.ts
+src/data
+public/data
